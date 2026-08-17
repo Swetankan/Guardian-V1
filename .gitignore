@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.suo
+*.zip
+master_prompt.md
+installer/MT7921Guardian*/
+installer/*.cmd

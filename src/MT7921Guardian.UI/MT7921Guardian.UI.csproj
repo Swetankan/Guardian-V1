@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>MT7921Guardian</AssemblyName>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.3.2" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="8.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MT7921Guardian.Core\MT7921Guardian.Core.csproj" />
+    <ProjectReference Include="..\MT7921Guardian.DeviceMonitor\MT7921Guardian.DeviceMonitor.csproj" />
+    <ProjectReference Include="..\MT7921Guardian.Recovery\MT7921Guardian.Recovery.csproj" />
+    <ProjectReference Include="..\MT7921Guardian.Diagnostics\MT7921Guardian.Diagnostics.csproj" />
+    <ProjectReference Include="..\MT7921Guardian.Logging\MT7921Guardian.Logging.csproj" />
+    <ProjectReference Include="..\MT7921Guardian.Notifications\MT7921Guardian.Notifications.csproj" />
+    <ProjectReference Include="..\MT7921Guardian.Shared\MT7921Guardian.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

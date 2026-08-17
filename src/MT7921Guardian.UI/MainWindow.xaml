@@ -1,0 +1,17 @@
+<Window x:Class="MT7921Guardian.UI.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="MT7921 Guardian" Height="590" Width="920" MinHeight="480" MinWidth="720" Background="{StaticResource SurfaceBrush}" WindowStartupLocation="CenterScreen">
+    <Grid Margin="32">
+        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="24" /><RowDefinition Height="*" /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
+        <StackPanel><TextBlock Text="MT7921 Guardian" FontSize="30" FontWeight="SemiBold" /><TextBlock Text="Wireless recovery, quietly watching over your connection." Foreground="{StaticResource MutedBrush}" FontSize="14" Margin="0,7,0,0" /></StackPanel>
+        <Border Grid.Row="2" Background="{StaticResource CardBrush}" CornerRadius="14" Padding="28">
+            <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="24" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                <StackPanel Orientation="Horizontal"><Ellipse Width="13" Height="13" Fill="{Binding StatusBrush}" VerticalAlignment="Center" Margin="0,0,10,0" /><TextBlock Text="{Binding StatusText}" FontSize="18" FontWeight="SemiBold" /></StackPanel>
+                <UniformGrid Grid.Row="2" Columns="2" Rows="3">
+                    <StackPanel Margin="4"><TextBlock Text="Wi-Fi state" Foreground="{StaticResource MutedBrush}" /><TextBlock Text="{Binding WiFiState}" FontSize="20" /></StackPanel><StackPanel Margin="4"><TextBlock Text="Bluetooth state" Foreground="{StaticResource MutedBrush}" /><TextBlock Text="{Binding BluetoothState}" FontSize="20" /></StackPanel>
+                    <StackPanel Margin="4"><TextBlock Text="Last scan" Foreground="{StaticResource MutedBrush}" /><TextBlock Text="{Binding LastScan}" FontSize="16" /></StackPanel><StackPanel Margin="4"><TextBlock Text="Recoveries today" Foreground="{StaticResource MutedBrush}" /><TextBlock Text="{Binding RecoveriesToday}" FontSize="20" /></StackPanel>
+                    <StackPanel Margin="4"><TextBlock Text="Driver" Foreground="{StaticResource MutedBrush}" /><TextBlock Text="Windows managed" FontSize="16" /></StackPanel><StackPanel Margin="4"><TextBlock Text="Windows" Foreground="{StaticResource MutedBrush}" /><TextBlock Text="{Binding WindowsVersion}" FontSize="16" /></StackPanel>
+                </UniformGrid>
+            </Grid>
+        </Border>
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0"><Button Content="Open Logs" Command="{Binding OpenLogsCommand}" Background="#4B5563" /><Button Content="Export Diagnostics" Command="{Binding ExportDiagnosticsCommand}" Background="#4B5563" /><Button Content="Recover Now" Command="{Binding RecoverNowCommand}" /></StackPanel>
+    </Grid>
+</Window>

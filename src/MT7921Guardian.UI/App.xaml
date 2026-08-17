@@ -1,0 +1,9 @@
+<Application x:Class="MT7921Guardian.UI.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <SolidColorBrush x:Key="SurfaceBrush" Color="#F7F8FA" />
+        <SolidColorBrush x:Key="CardBrush" Color="White" />
+        <SolidColorBrush x:Key="AccentBrush" Color="#0078D4" />
+        <SolidColorBrush x:Key="MutedBrush" Color="#5E6673" />
+        <Style TargetType="Button"><Setter Property="Padding" Value="16,9" /><Setter Property="Margin" Value="4" /><Setter Property="Background" Value="{StaticResource AccentBrush}" /><Setter Property="Foreground" Value="White" /><Setter Property="BorderThickness" Value="0" /></Style>
+    </Application.Resources>
+</Application>
